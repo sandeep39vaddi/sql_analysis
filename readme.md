@@ -45,15 +45,15 @@ This project analyzes a retail dataset using SQL to extract business insights re
 
 ### Sales by Region
 
-![Region](images/region_sales.png)
+![Region](regionsales.png)
 
 ### Profit by Category
 
-![Category](images/category_profit.png)
+![Category](catg_profit.png)
 
-### Loss-Making Products
+### Top customers
 
-![Loss](images/loss_products.png)
+![Loss](top_cust.png)
 
 ---
 
